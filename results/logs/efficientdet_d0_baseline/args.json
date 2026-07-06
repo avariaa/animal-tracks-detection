@@ -1,0 +1,12 @@
+{
+    "model": "EfficientDet-D0",
+    "dataset_dir": "C:\\Users\\Пользователь\\Desktop\\варины модельки\\data",
+    "epochs": 10,
+    "batch_size": 2,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0005,
+    "seed": 42,
+    "image_size": 512,
+    "num_classes_including_background": 19,
+    "device": "cuda"
+}

@@ -1,0 +1,19 @@
+project:
+  name: animal-tracks-detection
+  seed: 42
+
+dataset:
+  yolo: data/animal-footprints-yolo/data.yaml
+  coco: data/animal-footprints-coco
+
+training:
+  epochs: 50
+  batch_size: 16
+  image_size: 640
+  learning_rate: 0.001
+
+device:
+  type: cuda
+
+results:
+  save_dir: results/logs

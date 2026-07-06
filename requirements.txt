@@ -1,0 +1,12 @@
+torch
+torchvision
+ultralytics
+effdet
+pycocotools
+numpy
+pandas
+matplotlib
+Pillow
+opencv-python
+PyYAML
+tqdm
